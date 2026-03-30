@@ -1,6 +1,6 @@
 module github.com/uberswe/LoopiaDomainBackorder
 
-go 1.24
+go 1.25.0
 
 require (
 	github.com/go-vgo/robotgo v0.110.8
@@ -34,8 +34,7 @@ require (
 	github.com/vcaesar/tt v0.20.1 // indirect
 	github.com/yusufpapurcu/wmi v1.2.4 // indirect
 	golang.org/x/exp v0.0.0-20250506013437-ce4c2cf36ca6 // indirect
-	golang.org/x/image v0.27.0 // indirect
+	golang.org/x/image v0.38.0 // indirect
 	golang.org/x/net v0.42.0 // indirect
 	golang.org/x/sys v0.34.0 // indirect
-	golang.org/x/text v0.27.0 // indirect
 )
